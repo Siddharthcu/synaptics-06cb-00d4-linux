@@ -1,3 +1,4 @@
+[**தமிழ்**](https://github.com/Siddharthcu/synaptics-06cb-00d4-linux/blob/main/README_ta.md)
 # synaptics-06cb-00d4-linux
 Synaptics 06cb:00d4 Fingerprint reader for linux tested on Toshiba Dynabook X40J
 
